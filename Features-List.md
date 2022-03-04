@@ -22,11 +22,10 @@ Noted is an application for users to create notes, organize notes with notebooks
 * Users can edit tags on notes
 * Users can remove tags from notes
 
-### 6. Share (Bonus)
-* Users can share notes with other users
-* Users can share notebooks with other users
-
-### 7. Search (Bonus)
+### 6. Search (Bonus)
 * Users can search Notebooks, Notes, and Tags
 
-### 8. Rich-text Editing (Bonus)
+### 7. Rich-text Editing (Bonus)
+
+### 8. Auto-save (Bonus)
+
