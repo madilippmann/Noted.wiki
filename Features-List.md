@@ -1,11 +1,11 @@
-TODO Noted description here
+Noted is an application for users to create and organize notes. Noted is a clone of Evernote. TODO Fix this whole description.
 
 1. Hosting on Heroku
 
 2. New Account Creation, login, and guest/demo login.
 * Users can sign up, login, and logout.
-* Users can a demo login to access all features of site.
-* Users must be logged in to access any features of site.
+* Users can a demo login to access the site features.
+* Users must be logged in to access any features of the site.
 
 3. Notes
 * Users can create notes.
