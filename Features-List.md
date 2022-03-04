@@ -19,6 +19,7 @@ Noted is an application for users to create notes, organize notes with notebooks
 
 4. Tags
 * Users can create tags and add them to individual notes
+* Users can remove tags from notes
 
 5. Share (Bonus)
 * Users can share notes with other users
@@ -27,4 +28,4 @@ Noted is an application for users to create notes, organize notes with notebooks
 6. Search (Bonus)
 * Users can search Notebooks, Notes, and Tags
 
-7. Rich-text Editing
+7. Rich-text Editing (Bonus)
