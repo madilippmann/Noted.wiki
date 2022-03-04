@@ -31,7 +31,4 @@ _Users can create, view, edit, and delete tags_
 * `PATCH /api/tags/:tagId` 
 * `DELETE /api/tags/:tagId`
 
-## Shares
-_Users can add and remove note sharing privileges with other users_
-* `POST ` Need help structuring this...
-* `DELETE` 
+
