@@ -11,24 +11,24 @@ _Logged in users can logout_
 ## Notes
 _Users can create, view, edit, and delete notes_
 
-* `GET /api/notes/:noteId`
-* `POST /api/notes`
-* `PATCH /api/notes/:noteId`
-* `DELETE /api/notes/:noteId`
+* `GET /api/users/:userId/notes/:noteId`
+* `POST /api/users/:userId/notes`
+* `PATCH /api/users/:userId/notes/:noteId`
+* `DELETE /api/users/:userId/notes/:noteId`
 
 ## Notebooks
 _Users can create, view, edit, and delete notebooks_
 
-* `GET /api/notebooks/:notebookId`
-* `POST /api/notebooks`
-* `PATCH /api/notebooks/:notebookId`
-* `DELETE /api/notebooks/:notebookId`
+* `GET /api/users/:userId/notebooks/:notebookId`
+* `POST /api/users/:userId/notebooks`
+* `PATCH /api/users/:userId/notebooks/:notebookId`
+* `DELETE /api/users/:userId/notebooks/:notebookId`
 
 ## Tags
 _Users can create, view, edit, and delete tags_
-* `GET /api/tags/:tagId`
-* `POST /api/tags` 
-* `PATCH /api/tags/:tagId` 
-* `DELETE /api/tags/:tagId`
+* `GET /api/users/:userId/tags/:tagId`
+* `POST /api/users/:userId/tags` 
+* `PATCH /api/users/:userId/tags/:tagId` 
+* `DELETE /api/users/:userId/tags/:tagId`
 
 
