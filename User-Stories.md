@@ -105,14 +105,24 @@ _**As a logged in user, I want to be able to add tags to my notes to further org
 
 _**As a logged in user, I want to be able to see the tags I add to my notes.**_
 
+* When I'm on the /notes/:noteId page:
+    * I can view the tags added to my note.
+* When I'm on the /notes page:
+    * I can view the first two tags added to my note.
+
 ## Updating Tags
 
 _**As a logged in user, I want to be able to change the tags I add to my notes.**_
+
+* When I'm on the /notes/:noteId page:
+    * I can change the name of my tag.
 
 ## Deleting Tags
 
 _**As a logged in user, I want to be able to remove tags I no longer want.**_
 
+* When I'm on the /notes/:noteId page:
+    * I can delete a tag.
 
 ## Search (Bonus)
 
