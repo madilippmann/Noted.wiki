@@ -134,6 +134,12 @@ _**As a logged in user, I want to be able to search already existing note titles
 
 ## Rich Text Editing (Bonus)
 
+_**As a logged in user, I want to have the ability to write notes with rich text editing.**_
+
+* When I'm on the notes/:noteId page:
+    - [x] I can select options from the rich text editing bar to add styling to my notes.
+
+
 ## Auto Save (Bonus)
 
 _**As a logged in user, I want my notes to automatically save any changes made every second so that I do not lose my note if I forget to manually save it.**_
