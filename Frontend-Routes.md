@@ -19,5 +19,3 @@ _Notebooks page displaying all user's notebooks_
 ### `/notebooks/:notebookId`
 _Individual notebook's page_
 
-### `/tags/:tagId`
-_Tags page_
